@@ -1,0 +1,11 @@
+{
+  "title": "Smile",
+  "description": "Connects patients with verified doctors and clinics for multilingual care discovery, real-time bookings, digital queues, and AI-supported health records.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
